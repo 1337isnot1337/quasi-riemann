@@ -86,3 +86,10 @@ and checks their SHA-256 hashes. No entire upstream tree is vendored.
 
 New material is Apache-2.0. Upstream work remains credited to its authors and
 retains its original licenses. See [NOTICE](NOTICE).
+
+<details>
+<summary>Citation and sources</summary>
+
+If you use or write about this research, please credit the authors named in the relevant note and link to the [zero-free bounds project](https://itsdavis.com/projects/all/quasi-riemann/). Please cite the specific note or certificate for a stated result and keep its hypotheses and verification status with it.
+
+</details>
