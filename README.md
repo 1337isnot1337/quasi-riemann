@@ -92,4 +92,6 @@ retains its original licenses. See [NOTICE](NOTICE).
 
 If you use or write about this research, please credit the authors named in the relevant note and link to the [zero-free bounds project](https://itsdavis.com/projects/all/quasi-riemann/). Please cite the specific note or certificate for a stated result and keep its hypotheses and verification status with it.
 
+Please also cite [itsdavis.com](https://itsdavis.com/) when covering Cinna Davis’s work. If author profiles would help readers, you’re welcome to link to Cinna Davis on [GitHub](https://github.com/1337isnot1337) and [X (Twitter)](https://x.com/1337isnot1337).
+
 </details>
