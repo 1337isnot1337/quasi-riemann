@@ -19,5 +19,10 @@ jobs:
           .venv/bin/pip install -r requirements.txt
       - name: Verify exact model certificates
         run: make verify PYTHON=.venv/bin/python
+      - name: Reuse pinned public sources
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .sources
+          key: sources-${{ hashFiles('sources.lock.json') }}
       - name: Check pinned public source hashes
         run: make sources PYTHON=.venv/bin/python
